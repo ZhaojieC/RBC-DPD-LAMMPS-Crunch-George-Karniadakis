@@ -1,5 +1,7 @@
 # rbc-dpd-lammps
 
+*[CRUNCH Group](https://www.brown.edu/research/projects/crunch/) of Prof. [George Em Karniadakis](https://www.brown.edu/research/projects/crunch/george-karniadakis), Brown University. Until December 2026 this repository was called `rbc-dpd-lammps`; links to the old name lead here.*
+
 A red blood cell model for [LAMMPS](https://www.lammps.org): a triangulated
 cell membrane in a dissipative particle dynamics (DPD) solvent, with no-slip
 walls. The repository adds a few styles to a standard LAMMPS release and
@@ -7,7 +9,7 @@ comes with five small examples, from a cell at rest to a cell squeezing
 through a slit.
 
 A version for one NVIDIA GPU (KOKKOS package) is in
-[rbc-dpd-lammps-gpu](https://github.com/ZhaojieC/rbc-dpd-lammps-gpu).
+[rbc-dpd-lammps-gpu](https://github.com/ZhaojieC/RBC-DPD-LAMMPS-GPU-Crunch-George-Karniadakis).
 
 If you use this code, please cite
 [Chai et al., Biophys. J. 125, 6766-6785 (2026)](https://doi.org/10.1016/j.bpj.2026.10.021).
@@ -31,7 +33,7 @@ You need git, CMake 3.20 or newer, a C++17 compiler and, for parallel runs,
 MPI. Then
 
 ```
-git clone https://github.com/ZhaojieC/rbc-dpd-lammps.git
+git clone https://github.com/ZhaojieC/RBC-DPD-LAMMPS-Crunch-George-Karniadakis.git rbc-dpd-lammps
 cd rbc-dpd-lammps
 ./build.sh
 ```
